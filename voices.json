@@ -1,0 +1,598 @@
+{
+  "voices": {
+    "English": [
+      {
+        "id": "en-US-AvaMultilingualNeural",
+        "name": "Ava",
+        "gender": "Female",
+        "description": "Warm, clear, natural - excellent for general use"
+      },
+      {
+        "id": "en-US-AndrewMultilingualNeural",
+        "name": "Andrew",
+        "gender": "Male",
+        "description": "Professional, crisp, clear tone"
+      },
+      {
+        "id": "en-US-EmmaMultilingualNeural",
+        "name": "Emma",
+        "gender": "Female",
+        "description": "Smooth, articulate, highly natural"
+      },
+      {
+        "id": "en-US-BrianMultilingualNeural",
+        "name": "Brian",
+        "gender": "Male",
+        "description": "Deep, authoritative, crystal clear"
+      },
+      {
+        "id": "en-GB-SoniaNeural",
+        "name": "Sonia",
+        "gender": "Female",
+        "description": "British English - Professional and clear"
+      },
+      {
+        "id": "en-GB-RyanNeural",
+        "name": "Ryan",
+        "gender": "Male",
+        "description": "British English - Natural and warm"
+      },
+      {
+        "id": "en-AU-NatashaNeural",
+        "name": "Natasha",
+        "gender": "Female",
+        "description": "Australian English - Friendly and clear"
+      },
+      {
+        "id": "en-AU-WilliamNeural",
+        "name": "William",
+        "gender": "Male",
+        "description": "Australian English - Professional"
+      }
+    ],
+    "Spanish": [
+      {
+        "id": "es-ES-ElviraNeural",
+        "name": "Elvira",
+        "gender": "Female",
+        "description": "Clear, natural Spanish (Spain)"
+      },
+      {
+        "id": "es-ES-AlvaroNeural",
+        "name": "Alvaro",
+        "gender": "Male",
+        "description": "Professional, crisp Spanish (Spain)"
+      },
+      {
+        "id": "es-MX-DaliaNeural",
+        "name": "Dalia",
+        "gender": "Female",
+        "description": "Mexican Spanish - Natural and warm"
+      },
+      {
+        "id": "es-MX-JorgeNeural",
+        "name": "Jorge",
+        "gender": "Male",
+        "description": "Mexican Spanish - Clear and friendly"
+      },
+      {
+        "id": "es-AR-ElenaNeural",
+        "name": "Elena",
+        "gender": "Female",
+        "description": "Argentinian Spanish - Natural"
+      },
+      {
+        "id": "es-AR-TomasNeural",
+        "name": "Tomas",
+        "gender": "Male",
+        "description": "Argentinian Spanish - Professional"
+      }
+    ],
+    "French": [
+      {
+        "id": "fr-FR-DeniseNeural",
+        "name": "Denise",
+        "gender": "Female",
+        "description": "Elegant, clear French"
+      },
+      {
+        "id": "fr-FR-HenriNeural",
+        "name": "Henri",
+        "gender": "Male",
+        "description": "Warm, natural French"
+      },
+      {
+        "id": "fr-CA-SylvieNeural",
+        "name": "Sylvie",
+        "gender": "Female",
+        "description": "Canadian French - Clear and natural"
+      },
+      {
+        "id": "fr-CA-AntoineNeural",
+        "name": "Antoine",
+        "gender": "Male",
+        "description": "Canadian French - Professional"
+      }
+    ],
+    "German": [
+      {
+        "id": "de-DE-KatjaNeural",
+        "name": "Katja",
+        "gender": "Female",
+        "description": "Clear, professional German"
+      },
+      {
+        "id": "de-DE-ConradNeural",
+        "name": "Conrad",
+        "gender": "Male",
+        "description": "Deep, authoritative German"
+      },
+      {
+        "id": "de-AT-IngridNeural",
+        "name": "Ingrid",
+        "gender": "Female",
+        "description": "Austrian German - Natural"
+      },
+      {
+        "id": "de-AT-JonasNeural",
+        "name": "Jonas",
+        "gender": "Male",
+        "description": "Austrian German - Professional"
+      }
+    ],
+    "Japanese": [
+      {
+        "id": "ja-JP-NanamiNeural",
+        "name": "Nanami",
+        "gender": "Female",
+        "description": "Natural, expressive Japanese"
+      },
+      {
+        "id": "ja-JP-KeitaNeural",
+        "name": "Keita",
+        "gender": "Male",
+        "description": "Clear, warm Japanese"
+      },
+      {
+        "id": "ja-JP-AoiNeural",
+        "name": "Aoi",
+        "gender": "Female",
+        "description": "Young, energetic Japanese"
+      },
+      {
+        "id": "ja-JP-DaichiNeural",
+        "name": "Daichi",
+        "gender": "Male",
+        "description": "Professional Japanese"
+      }
+    ],
+    "Korean": [
+      {
+        "id": "ko-KR-SunHiNeural",
+        "name": "SunHi",
+        "gender": "Female",
+        "description": "Clear, natural Korean"
+      },
+      {
+        "id": "ko-KR-InJoonNeural",
+        "name": "InJoon",
+        "gender": "Male",
+        "description": "Professional, crisp Korean"
+      },
+      {
+        "id": "ko-KR-JiMinNeural",
+        "name": "JiMin",
+        "gender": "Female",
+        "description": "Young, friendly Korean"
+      },
+      {
+        "id": "ko-KR-BongJinNeural",
+        "name": "BongJin",
+        "gender": "Male",
+        "description": "Warm Korean voice"
+      }
+    ],
+    "Chinese": [
+      {
+        "id": "zh-CN-XiaoxiaoNeural",
+        "name": "Xiaoxiao",
+        "gender": "Female",
+        "description": "Warm, natural Mandarin"
+      },
+      {
+        "id": "zh-CN-YunxiNeural",
+        "name": "Yunxi",
+        "gender": "Male",
+        "description": "Clear, professional Mandarin"
+      },
+      {
+        "id": "zh-CN-YunyangNeural",
+        "name": "Yunyang",
+        "gender": "Male",
+        "description": "News anchor style Mandarin"
+      },
+      {
+        "id": "zh-CN-XiaochenNeural",
+        "name": "Xiaochen",
+        "gender": "Female",
+        "description": "Cheerful Mandarin"
+      },
+      {
+        "id": "zh-HK-HiuGaaiNeural",
+        "name": "HiuGaai",
+        "gender": "Female",
+        "description": "Natural Cantonese"
+      },
+      {
+        "id": "zh-HK-WanLungNeural",
+        "name": "WanLung",
+        "gender": "Male",
+        "description": "Professional Cantonese"
+      }
+    ],
+    "Italian": [
+      {
+        "id": "it-IT-ElsaNeural",
+        "name": "Elsa",
+        "gender": "Female",
+        "description": "Natural Italian voice"
+      },
+      {
+        "id": "it-IT-DiegoNeural",
+        "name": "Diego",
+        "gender": "Male",
+        "description": "Professional Italian voice"
+      },
+      {
+        "id": "it-IT-IsabellaNeural",
+        "name": "Isabella",
+        "gender": "Female",
+        "description": "Warm, expressive Italian"
+      }
+    ],
+    "Portuguese": [
+      {
+        "id": "pt-BR-FranciscaNeural",
+        "name": "Francisca",
+        "gender": "Female",
+        "description": "Brazilian Portuguese - Natural"
+      },
+      {
+        "id": "pt-BR-AntonioNeural",
+        "name": "Antonio",
+        "gender": "Male",
+        "description": "Brazilian Portuguese - Professional"
+      },
+      {
+        "id": "pt-PT-RaquelNeural",
+        "name": "Raquel",
+        "gender": "Female",
+        "description": "European Portuguese - Clear"
+      },
+      {
+        "id": "pt-PT-DuarteNeural",
+        "name": "Duarte",
+        "gender": "Male",
+        "description": "European Portuguese - Professional"
+      }
+    ],
+    "Russian": [
+      {
+        "id": "ru-RU-SvetlanaNeural",
+        "name": "Svetlana",
+        "gender": "Female",
+        "description": "Natural Russian voice"
+      },
+      {
+        "id": "ru-RU-DmitryNeural",
+        "name": "Dmitry",
+        "gender": "Male",
+        "description": "Professional Russian voice"
+      },
+      {
+        "id": "ru-RU-DariyaNeural",
+        "name": "Dariya",
+        "gender": "Female",
+        "description": "Clear Russian voice"
+      }
+    ],
+    "Dutch": [
+      {
+        "id": "nl-NL-ColetteNeural",
+        "name": "Colette",
+        "gender": "Female",
+        "description": "Natural Dutch voice"
+      },
+      {
+        "id": "nl-NL-MaartenNeural",
+        "name": "Maarten",
+        "gender": "Male",
+        "description": "Professional Dutch voice"
+      },
+      {
+        "id": "nl-NL-FennaNeural",
+        "name": "Fenna",
+        "gender": "Female",
+        "description": "Warm Dutch voice"
+      }
+    ],
+    "Polish": [
+      {
+        "id": "pl-PL-ZofiaNeural",
+        "name": "Zofia",
+        "gender": "Female",
+        "description": "Natural Polish voice"
+      },
+      {
+        "id": "pl-PL-MarekNeural",
+        "name": "Marek",
+        "gender": "Male",
+        "description": "Professional Polish voice"
+      }
+    ],
+    "Turkish": [
+      {
+        "id": "tr-TR-EmelNeural",
+        "name": "Emel",
+        "gender": "Female",
+        "description": "Natural Turkish voice"
+      },
+      {
+        "id": "tr-TR-AhmetNeural",
+        "name": "Ahmet",
+        "gender": "Male",
+        "description": "Professional Turkish voice"
+      }
+    ],
+    "Arabic": [
+      {
+        "id": "ar-SA-ZariyahNeural",
+        "name": "Zariyah",
+        "gender": "Female",
+        "description": "Natural Arabic voice (Saudi)"
+      },
+      {
+        "id": "ar-SA-HamedNeural",
+        "name": "Hamed",
+        "gender": "Male",
+        "description": "Professional Arabic voice (Saudi)"
+      },
+      {
+        "id": "ar-EG-SalmaNeural",
+        "name": "Salma",
+        "gender": "Female",
+        "description": "Egyptian Arabic - Natural"
+      },
+      {
+        "id": "ar-EG-ShakirNeural",
+        "name": "Shakir",
+        "gender": "Male",
+        "description": "Egyptian Arabic - Professional"
+      }
+    ],
+    "Hindi": [
+      {
+        "id": "hi-IN-SwaraNeural",
+        "name": "Swara",
+        "gender": "Female",
+        "description": "Natural Hindi voice"
+      },
+      {
+        "id": "hi-IN-MadhurNeural",
+        "name": "Madhur",
+        "gender": "Male",
+        "description": "Professional Hindi voice"
+      }
+    ],
+    "Swedish": [
+      {
+        "id": "sv-SE-SofieNeural",
+        "name": "Sofie",
+        "gender": "Female",
+        "description": "Natural Swedish voice"
+      },
+      {
+        "id": "sv-SE-MattiasNeural",
+        "name": "Mattias",
+        "gender": "Male",
+        "description": "Professional Swedish voice"
+      }
+    ],
+    "Norwegian": [
+      {
+        "id": "nb-NO-PernilleNeural",
+        "name": "Pernille",
+        "gender": "Female",
+        "description": "Natural Norwegian voice"
+      },
+      {
+        "id": "nb-NO-FinnNeural",
+        "name": "Finn",
+        "gender": "Male",
+        "description": "Professional Norwegian voice"
+      }
+    ],
+    "Danish": [
+      {
+        "id": "da-DK-ChristelNeural",
+        "name": "Christel",
+        "gender": "Female",
+        "description": "Natural Danish voice"
+      },
+      {
+        "id": "da-DK-JeppeNeural",
+        "name": "Jeppe",
+        "gender": "Male",
+        "description": "Professional Danish voice"
+      }
+    ],
+    "Finnish": [
+      {
+        "id": "fi-FI-NooraNeural",
+        "name": "Noora",
+        "gender": "Female",
+        "description": "Natural Finnish voice"
+      },
+      {
+        "id": "fi-FI-HarriNeural",
+        "name": "Harri",
+        "gender": "Male",
+        "description": "Professional Finnish voice"
+      }
+    ],
+    "Greek": [
+      {
+        "id": "el-GR-AthinaNeural",
+        "name": "Athina",
+        "gender": "Female",
+        "description": "Natural Greek voice"
+      },
+      {
+        "id": "el-GR-NestorasNeural",
+        "name": "Nestoras",
+        "gender": "Male",
+        "description": "Professional Greek voice"
+      }
+    ],
+    "Czech": [
+      {
+        "id": "cs-CZ-VlastaNeural",
+        "name": "Vlasta",
+        "gender": "Female",
+        "description": "Natural Czech voice"
+      },
+      {
+        "id": "cs-CZ-AntoninNeural",
+        "name": "Antonin",
+        "gender": "Male",
+        "description": "Professional Czech voice"
+      }
+    ],
+    "Hungarian": [
+      {
+        "id": "hu-HU-NoemiNeural",
+        "name": "Noemi",
+        "gender": "Female",
+        "description": "Natural Hungarian voice"
+      },
+      {
+        "id": "hu-HU-TamasNeural",
+        "name": "Tamas",
+        "gender": "Male",
+        "description": "Professional Hungarian voice"
+      }
+    ],
+    "Thai": [
+      {
+        "id": "th-TH-PremwadeeNeural",
+        "name": "Premwadee",
+        "gender": "Female",
+        "description": "Natural Thai voice"
+      },
+      {
+        "id": "th-TH-NiwatNeural",
+        "name": "Niwat",
+        "gender": "Male",
+        "description": "Professional Thai voice"
+      }
+    ],
+    "Vietnamese": [
+      {
+        "id": "vi-VN-HoaiMyNeural",
+        "name": "HoaiMy",
+        "gender": "Female",
+        "description": "Natural Vietnamese voice"
+      },
+      {
+        "id": "vi-VN-NamMinhNeural",
+        "name": "NamMinh",
+        "gender": "Male",
+        "description": "Professional Vietnamese voice"
+      }
+    ],
+    "Indonesian": [
+      {
+        "id": "id-ID-GadisNeural",
+        "name": "Gadis",
+        "gender": "Female",
+        "description": "Natural Indonesian voice"
+      },
+      {
+        "id": "id-ID-ArdiNeural",
+        "name": "Ardi",
+        "gender": "Male",
+        "description": "Professional Indonesian voice"
+      }
+    ],
+    "Ukrainian": [
+      {
+        "id": "uk-UA-PolinaNeural",
+        "name": "Polina",
+        "gender": "Female",
+        "description": "Natural Ukrainian voice"
+      },
+      {
+        "id": "uk-UA-OstapNeural",
+        "name": "Ostap",
+        "gender": "Male",
+        "description": "Professional Ukrainian voice"
+      }
+    ],
+    "Romanian": [
+      {
+        "id": "ro-RO-AlinaNeural",
+        "name": "Alina",
+        "gender": "Female",
+        "description": "Natural Romanian voice"
+      },
+      {
+        "id": "ro-RO-EmilNeural",
+        "name": "Emil",
+        "gender": "Male",
+        "description": "Professional Romanian voice"
+      }
+    ],
+    "Bulgarian": [
+      {
+        "id": "bg-BG-KalinaNeural",
+        "name": "Kalina",
+        "gender": "Female",
+        "description": "Natural Bulgarian voice"
+      },
+      {
+        "id": "bg-BG-BorislavNeural",
+        "name": "Borislav",
+        "gender": "Male",
+        "description": "Professional Bulgarian voice"
+      }
+    ],
+    "Slovak": [
+      {
+        "id": "sk-SK-ViktoriaNeural",
+        "name": "Viktoria",
+        "gender": "Female",
+        "description": "Natural Slovak voice"
+      },
+      {
+        "id": "sk-SK-LukasNeural",
+        "name": "Lukas",
+        "gender": "Male",
+        "description": "Professional Slovak voice"
+      }
+    ],
+    "Croatian": [
+      {
+        "id": "hr-HR-GabrijelaNeural",
+        "name": "Gabrijela",
+        "gender": "Female",
+        "description": "Natural Croatian voice"
+      },
+      {
+        "id": "hr-HR-SreckoNeural",
+        "name": "Srecko",
+        "gender": "Male",
+        "description": "Professional Croatian voice"
+      }
+    ]
+  }
+}
